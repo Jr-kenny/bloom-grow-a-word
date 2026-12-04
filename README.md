@@ -1,5 +1,9 @@
 # Bloom — Grow-a-Word
 
+![make.fun](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01.svg) ![rank](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/Jr-kenny/bloom-grow-a-word/rank.svg) ![reward](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/Jr-kenny/bloom-grow-a-word/reward.svg)
+
+Built for the [make.fun word game bounty](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01).
+
 A word game about growing words one letter at a time.
 
 Each round starts from a seed word. Every turn the player plants exactly
